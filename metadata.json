@@ -1,0 +1,6 @@
+{
+  "name": "AEROBREAKER — Flip 8",
+  "description": "A dual-screen Flip 8 arcade aerial shooter pairing a sunlit action display on top with an interactive tactile radar and button controller deck below.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
